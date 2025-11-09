@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HarborView Family Health</title>
+<meta name="description" content="HarborView Family Health — community GP, vaccinations, family wellness." />
+<meta name="keywords" content="clinic, GP, immunisations, family health, wellness, Sydney" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script defer src="js/main.js"></script>
+
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Go to home">
+    <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <circle cx="12" cy="12" r="10" fill="currentColor" opacity="0.1"></circle>
+      <path d="M3 12c4-5 10-5 14 0-4 1.5-8 3.5-11 6 3-1 6-1 9 0-3 2-6 3-9 3-4 0-7-3-7-7 0-1 .2-2 .5-3z" fill="currentColor"></path>
+    </svg>
+    <span>HarborView</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+  <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="bmi.html">BMI Calculator</a></li>
+      <li><a href="appointment.html">Appointment Request</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+  <header class="page-header reveal">
+    <h1>Appointment Request</h1>
+    <p>Send your preferred time and we’ll get back to you.</p>
+  </header>
+
+  <form id="appt-form" class="form card reveal" novalidate>
+    <div class="field">
+      <label for="name">Name</label>
+      <input id="name" name="name" required maxlength="80" />
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+    </div>
+    <div class="field">
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel" pattern="[0-9 +()-](6,)" placeholder="e.g., (02) 7890 4567" required />
+    </div>
+    <div class="field">
+      <label for="date">Preferred Date</label>
+      <input id="date" name="date" type="date" required />
+    </div>
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Reason for visit..."></textarea>
+    </div>
+    <button class="btn" type="submit">Send request</button>
+    <p class="help">We respond within one business day.</p>
+    <p class="form-status" aria-live="polite"></p>
+  </form>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>HarborView Family Health</h3>
+      <p>Gentle care by the coast. Mon–Sat.</p>
+    </div>
+    <div>
+      <h4>Clinic Hours</h4>
+      <ul class="hours">
+        <li>Mon–Fri: 8:30–18:30</li>
+        <li>Sat: 9:30–13:30</li>
+        <li>Sun/Public Holidays: Closed</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><strong>Phone:</strong> (02) 7890 4567<br>
+      <strong>Email:</strong> care@harborview.example</p>
+    </div>
+  </div>
+  <p class="copyright">© 2025 HarborView Family Health. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
